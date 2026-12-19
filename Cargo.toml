@@ -52,7 +52,7 @@ strum = { version = "0.28", features = ["derive"] }
 libc = "0.2"
 parking_lot = "0.12"
 tempfile = "3"
-itertools = "0.15"
+itertools = "0.16"
 syn = { version = "3", features = ["full"] }
 quote = "1"
 darling = "0.24"
